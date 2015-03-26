@@ -2,6 +2,10 @@
 
 The web tier is based on HTML5 and Javascript via the [AngularJS](https://angularjs.org/) framework.  The cloud browser is primarily designed as a single-page app, communicating to the 'mid-tier' environment through RESTful URLs and JSON.
 
+## Docs and Intros
+
+* Great intro to basics[here](http://weblogs.asp.net/dwahlin/video-tutorial-angularjs-fundamentals-in-60-ish-minutes)
+
 # Mid-tier environment
 
 The mid-tier uses the [Grails](https://grails.org/) framework, and rests on top of [Jargon](https://github.com/DICE-UNC/jargon) and [Jargon-Extensions](https://github.com/DICE-UNC/jargon-extensions), as well as other related libraries.
