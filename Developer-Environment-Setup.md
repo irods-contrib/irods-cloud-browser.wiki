@@ -18,6 +18,10 @@ Another popular IDE is IntelliJ IDEA, which is [here](https://www.jetbrains.com/
 
 NetBeans is another popular IDE, and can be found [here](https://netbeans.org/features/groovy/)
 
+Note: use this command in the mid-tier directory to build an eclipse project
+
+`grails integrate-with --eclipse`
+
 ### Checkout and build web tier project
 
 
