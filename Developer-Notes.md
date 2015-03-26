@@ -4,7 +4,7 @@ The web tier is based on HTML5 and Javascript via the [AngularJS](https://angula
 
 ## Docs and Intros
 
-* Great intro to basics[here](http://weblogs.asp.net/dwahlin/video-tutorial-angularjs-fundamentals-in-60-ish-minutes)
+* Great intro to basics [here](http://weblogs.asp.net/dwahlin/video-tutorial-angularjs-fundamentals-in-60-ish-minutes)
 
 # Mid-tier environment
 
