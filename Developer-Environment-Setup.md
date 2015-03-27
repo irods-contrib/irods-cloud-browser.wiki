@@ -1,5 +1,10 @@
 # Web and Javascript environment 
 
+The cloud browser is built with Bootstrap and AngularJS.  
+
+* AngularJS is [here](https://angularjs.org/)
+* Bootstrap is [here] (http://getbootstrap.com/)
+* The starting template came from Angular Seed, available on GitHub [here] (https://github.com/angular/angular-seed)
 
 
 # Mid-tier environment
@@ -23,7 +28,6 @@ Note: use this command in the mid-tier directory to build an eclipse project
 `grails integrate-with --eclipse`
 
 ### Checkout and build web tier project
-
 
 
 
