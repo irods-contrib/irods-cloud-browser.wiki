@@ -5,7 +5,7 @@ The cloud browser is built with Bootstrap and AngularJS.
 * AngularJS is [here](https://angularjs.org/)
 * Bootstrap is [here] (http://getbootstrap.com/)
 * The starting template came from Angular Seed, available on GitHub [here] (https://github.com/angular/angular-seed)
-
+* Script and html dependencies can be managed via [bower] (http://bower.io/)
 
 # Mid-tier environment
 
