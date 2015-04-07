@@ -6,6 +6,7 @@ The web tier is based on HTML5 and Javascript via the [AngularJS](https://angula
 
 * Great intro to basics [here](http://weblogs.asp.net/dwahlin/video-tutorial-angularjs-fundamentals-in-60-ish-minutes)
 * Message Center Service docs [here](http://ngmodules.org/modules/message-center)
+* Angular reference [here](https://docs.angularjs.org/guide)
 * Angular JS API docs [here](https://docs.angularjs.org/api)
 
 # Mid-tier environment
