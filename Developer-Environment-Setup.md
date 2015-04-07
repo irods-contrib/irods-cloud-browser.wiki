@@ -7,6 +7,10 @@ The cloud browser is built with Bootstrap and AngularJS.
 * The starting template came from Angular Seed, available on GitHub [here] (https://github.com/angular/angular-seed)
 * Script and html dependencies can be managed via [bower] (http://bower.io/)
 
+You can run a local web server by going to irods-cloud-frontend and running
+
+'npm start'
+
 # Mid-tier environment
 
 ## Setup
@@ -28,6 +32,10 @@ Note: use this command in the mid-tier directory to build an eclipse project
 `grails integrate-with --eclipse`
 
 ### Checkout and build web tier project
+
+You can just run from the terminal by saying
+
+'grails run-app' and it starts on localhost:8080
 
 
 
