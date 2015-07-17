@@ -1,0 +1,29 @@
+Standard Color Codes for DFC
+
+#597D82
+
+#009550
+
+#C15554
+
+#039EB5 - BASE COLOR  
+
+#FFFFD3
+
+
+***
+
+
+SHADES OF BASE COLOR #039EB5
+
+
+#012F35
+
+#026675
+
+#039EB5
+
+#03A9C2
+
+#03889B
+
