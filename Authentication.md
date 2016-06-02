@@ -1,0 +1,1 @@
+For more information on authentication please refer to [Jargon's wiki](https://github.com/DICE-UNC/jargon/wiki/Authentication).
